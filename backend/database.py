@@ -16,7 +16,7 @@ if DATABASE_URL.startswith("postgresql://"):
 elif DATABASE_URL.startswith("postgres://"):
     DATABASE_URL = DATABASE_URL.replace("postgres://", "postgresql+asyncpg://", 1)
 
-engine = create_async_engine(DATABASE_URL, echo=False)
+engine = create_async_engine(DATABASE_URL, echo=False,connect_args={"ssl": "require"},pool_pre_ping=True,)
 
 AsyncSessionLocal = sessionmaker(
     engine,                      # which database to connect to
