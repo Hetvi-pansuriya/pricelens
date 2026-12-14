@@ -115,18 +115,18 @@ def _send_complete(
 
     html_content = f"""<!DOCTYPE html>
 <html>
-<body style="margin:0;padding:0;font-family:'Segoe UI',Arial,sans-serif;background-color:#0b0b0c;color:#ececec;">
+<body style="margin:0;padding:0;font-family:'Segoe UI',Arial,sans-serif;background-color:#F4F1E8;color:#252D27;">
 <table width="100%" cellpadding="0" cellspacing="0">
   <tr><td align="center" style="padding:40px 16px;">
-    <table width="560" cellpadding="0" cellspacing="0" style="background:#141415;border-radius:12px;border:1px solid #232325;overflow:hidden;box-shadow:0 8px 24px rgba(0,0,0,0.6);">
+    <table width="560" cellpadding="0" cellspacing="0" style="background:#FFFFFF;border-radius:12px;border:1px solid #E2E2D8;overflow:hidden;box-shadow:0 4px 16px rgba(37,45,39,0.08);">
       
       <!-- Brand Header -->
       <tr>
-        <td style="background-color:#0e0e10;border-bottom:1px solid #232325;padding:24px 32px;">
-          <div style="font-size:18px;font-weight:700;color:#ececec;letter-spacing:-0.02em;">
-            <span style="color:#ececec;font-size:20px;">●</span> PriceLens
+        <td style="background-color:#FFFEFA;border-bottom:1px solid #E2E2D8;padding:24px 32px;">
+          <div style="font-size:18px;font-weight:700;color:#252D27;letter-spacing:-0.02em;">
+            <span style="color:#244C3A;font-size:20px;">●</span> PriceLens
           </div>
-          <div style="font-size:12px;color:#9a9a9f;margin-top:2px;">
+          <div style="font-size:12px;color:#858C80;margin-top:2px;">
             SaaS Pricing Sensitivity & Market Benchmark
           </div>
         </td>
@@ -135,47 +135,47 @@ def _send_complete(
       <!-- Body Content -->
       <tr>
         <td style="padding:32px;">
-          <h2 style="margin:0 0 10px 0;font-size:20px;font-weight:700;color:#ececec;">
+          <h2 style="margin:0 0 10px 0;font-size:20px;font-weight:700;color:#252D27;">
             Pricing Analysis Complete
           </h2>
-          <p style="margin:0 0 20px 0;font-size:14px;color:#9a9a9f;line-height:1.5;">
-            Your pricing sensitivity model and market competitor benchmark for <strong style="color:#ececec;">{safe_name}</strong> have finished processing.
+          <p style="margin:0 0 20px 0;font-size:14px;color:#565F58;line-height:1.5;">
+            Your pricing sensitivity model and market competitor benchmark for <strong style="color:#252D27;">{safe_name}</strong> have finished processing.
           </p>
 
           <!-- Key Metrics Grid -->
           <table width="100%" cellpadding="0" cellspacing="0" style="margin-bottom:24px;">
             <tr>
-              <td width="48%" style="background:#18181a;border:1px solid #232325;border-radius:8px;padding:16px;">
-                <div style="font-size:11px;font-weight:700;color:#71717a;text-transform:uppercase;letter-spacing:0.06em;margin-bottom:4px;">Current MRR</div>
-                <div style="font-size:22px;font-weight:700;color:#ececec;">{mrr_display}</div>
+              <td width="48%" style="background:#FFFEFA;border:1px solid #E2E2D8;border-radius:8px;padding:16px;">
+                <div style="font-size:11px;font-weight:700;color:#858C80;text-transform:uppercase;letter-spacing:0.06em;margin-bottom:4px;">Current MRR</div>
+                <div style="font-size:22px;font-weight:700;color:#252D27;">{mrr_display}</div>
               </td>
               <td width="4%"></td>
-              <td width="48%" style="background:#18181a;border:1px solid #232325;border-radius:8px;padding:16px;">
-                <div style="font-size:11px;font-weight:700;color:#71717a;text-transform:uppercase;letter-spacing:0.06em;margin-bottom:4px;">Recommended Scenario</div>
-                <div style="font-size:22px;font-weight:700;color:#ececec;">{html.escape(str(recommended_increase))}</div>
+              <td width="48%" style="background:#E6EDE3;border:1px solid #91A98D;border-radius:8px;padding:16px;">
+                <div style="font-size:11px;font-weight:700;color:#244C3A;text-transform:uppercase;letter-spacing:0.06em;margin-bottom:4px;">Recommended Scenario</div>
+                <div style="font-size:22px;font-weight:700;color:#244C3A;">{html.escape(str(recommended_increase))}</div>
               </td>
             </tr>
           </table>
 
-          <p style="margin:0 0 24px 0;font-size:13.5px;color:#9a9a9f;line-height:1.5;">
+          <p style="margin:0 0 24px 0;font-size:13.5px;color:#565F58;line-height:1.5;">
             Your executive 3-page PDF report has been generated and attached to this email. You can also view the live interactive report online:
           </p>
 
           <div style="text-align:center;margin:28px 0;">
-            <a href="{report_url}" style="background-color:#ececec;border:1px solid #ececec;color:#0b0b0c;text-decoration:none;padding:12px 28px;font-size:14px;font-weight:600;border-radius:6px;display:inline-block;box-shadow:0 3px 10px rgba(0,0,0,0.5);">
+            <a href="{report_url}" style="background-color:#244C3A;border:1px solid #244C3A;color:#FFFEFA;text-decoration:none;padding:12px 28px;font-size:14px;font-weight:600;border-radius:6px;display:inline-block;box-shadow:0 3px 10px rgba(36,76,58,0.22);">
               View Interactive Report &rarr;
             </a>
           </div>
 
-          <div style="border-top:1px solid #232325;padding-top:18px;font-size:12px;color:#71717a;line-height:1.4;">
-            Attachment: <strong style="color:#ececec;">{Path(pdf_path).name if pdf_path else 'pricing-report.pdf'}</strong>
+          <div style="border-top:1px solid #E2E2D8;padding-top:18px;font-size:12px;color:#858C80;line-height:1.4;">
+            Attachment: <strong style="color:#252D27;">{Path(pdf_path).name if pdf_path else 'pricing-report.pdf'}</strong>
           </div>
         </td>
       </tr>
 
       <!-- Footer -->
       <tr>
-        <td style="background-color:#0e0e10;border-top:1px solid #232325;padding:16px 32px;font-size:11.5px;color:#71717a;text-align:center;">
+        <td style="background-color:#FFFEFA;border-top:1px solid #E2E2D8;padding:16px 32px;font-size:11.5px;color:#858C80;text-align:center;">
           PriceLens Automated Intelligence · Confidential Pricing Analysis
         </td>
       </tr>
@@ -312,15 +312,15 @@ def _send_reset(to_email: str, reset_link: str) -> bool:
 
     subject = "PriceLens — Reset your password"
     html_content = f"""
-    <div style="font-family:'Segoe UI',Arial,sans-serif;max-width:480px;margin:0 auto;padding:32px;background:#141415;border:1px solid #232325;border-radius:10px;color:#ececec;box-shadow:0 8px 24px rgba(0,0,0,0.6);">
-      <h2 style="color:#ececec;margin-top:0;">Reset your PriceLens password</h2>
-      <p style="color:#9a9a9f;font-size:14px;line-height:1.5;">Click below to set a new password. This secure link expires in 1 hour.</p>
+    <div style="font-family:'Segoe UI',Arial,sans-serif;max-width:480px;margin:0 auto;padding:32px;background:#FFFFFF;border:1px solid #E2E2D8;border-radius:10px;color:#252D27;box-shadow:0 4px 16px rgba(37,45,39,0.08);">
+      <h2 style="color:#252D27;margin-top:0;">Reset your PriceLens password</h2>
+      <p style="color:#565F58;font-size:14px;line-height:1.5;">Click below to set a new password. This secure link expires in 1 hour.</p>
       <div style="text-align:center;margin:24px 0;">
-        <a href="{safe_link}" style="display:inline-block;padding:12px 26px;background:#ececec;border:1px solid #ececec;color:#0b0b0c;border-radius:6px;text-decoration:none;font-weight:600;font-size:14px;box-shadow:0 3px 10px rgba(0,0,0,0.5);">
+        <a href="{safe_link}" style="display:inline-block;padding:12px 26px;background:#244C3A;border:1px solid #244C3A;color:#FFFEFA;border-radius:6px;text-decoration:none;font-weight:600;font-size:14px;box-shadow:0 3px 10px rgba(36,76,58,0.22);">
           Reset Password &rarr;
         </a>
       </div>
-      <p style="color:#71717a;font-size:12px;">If you did not request a password reset, you can safely ignore this email.</p>
+      <p style="color:#858C80;font-size:12px;">If you did not request a password reset, you can safely ignore this email.</p>
     </div>"""
 
     delivery_status = "simulated"

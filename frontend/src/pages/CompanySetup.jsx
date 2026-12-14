@@ -256,17 +256,17 @@ export const CompanySetup = () => {
       {/* Stepper Progress (03-setup-import.png) */}
       <div style={{ display: 'flex', alignItems: 'center', gap: '12px', marginBottom: '28px', fontSize: '13px' }}>
         <span style={{ fontWeight: step === 1 ? 700 : 500, color: step === 1 ? 'var(--primary)' : 'var(--text-secondary)' }}>
-          <span style={{ display: 'inline-block', width: '20px', height: '20px', borderRadius: '50%', backgroundColor: step === 1 ? 'var(--primary)' : 'var(--bg-inset)', color: step === 1 ? '#fff' : 'var(--text-secondary)', textAlign: 'center', lineHeight: '20px', marginRight: '6px', fontSize: '11px', fontWeight: 700 }}>1</span>
+          <span style={{ display: 'inline-block', width: '20px', height: '20px', borderRadius: '50%', backgroundColor: step === 1 ? 'var(--primary)' : 'var(--bg-inset)', color: step === 1 ? 'var(--text-inverse)' : 'var(--text-secondary)', textAlign: 'center', lineHeight: '20px', marginRight: '6px', fontSize: '11px', fontWeight: 700 }}>1</span>
           Source
         </span>
         <span style={{ color: 'var(--border-strong)' }}>—</span>
         <span style={{ fontWeight: step === 2 ? 700 : 500, color: step === 2 ? 'var(--primary)' : 'var(--text-secondary)' }}>
-          <span style={{ display: 'inline-block', width: '20px', height: '20px', borderRadius: '50%', backgroundColor: step === 2 ? 'var(--primary)' : 'var(--bg-inset)', color: step === 2 ? '#fff' : 'var(--text-secondary)', textAlign: 'center', lineHeight: '20px', marginRight: '6px', fontSize: '11px', fontWeight: 700 }}>2</span>
+          <span style={{ display: 'inline-block', width: '20px', height: '20px', borderRadius: '50%', backgroundColor: step === 2 ? 'var(--primary)' : 'var(--bg-inset)', color: step === 2 ? 'var(--text-inverse)' : 'var(--text-secondary)', textAlign: 'center', lineHeight: '20px', marginRight: '6px', fontSize: '11px', fontWeight: 700 }}>2</span>
           Review tiers
         </span>
         <span style={{ color: 'var(--border-strong)' }}>—</span>
         <span style={{ fontWeight: step === 3 ? 700 : 500, color: step === 3 ? 'var(--primary)' : 'var(--text-secondary)' }}>
-          <span style={{ display: 'inline-block', width: '20px', height: '20px', borderRadius: '50%', backgroundColor: step === 3 ? 'var(--primary)' : 'var(--bg-inset)', color: step === 3 ? '#fff' : 'var(--text-secondary)', textAlign: 'center', lineHeight: '20px', marginRight: '6px', fontSize: '11px', fontWeight: 700 }}>3</span>
+          <span style={{ display: 'inline-block', width: '20px', height: '20px', borderRadius: '50%', backgroundColor: step === 3 ? 'var(--primary)' : 'var(--bg-inset)', color: step === 3 ? 'var(--text-inverse)' : 'var(--text-secondary)', textAlign: 'center', lineHeight: '20px', marginRight: '6px', fontSize: '11px', fontWeight: 700 }}>3</span>
           Competitors
         </span>
       </div>

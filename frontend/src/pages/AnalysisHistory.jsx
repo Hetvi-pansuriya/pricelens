@@ -213,7 +213,7 @@ export const AnalysisHistory = () => {
                   <path
                     d={pathD}
                     fill="none"
-                    stroke="#8DA362"
+                    stroke="#91A98D"
                     strokeWidth="2.5"
                     strokeLinecap="round"
                     strokeLinejoin="round"
@@ -226,7 +226,7 @@ export const AnalysisHistory = () => {
                       cy={p.y}
                       r="4.5"
                       fill="#FFFFFF"
-                      stroke="#5B6E38"
+                      stroke="#244C3A"
                       strokeWidth="2.2"
                     />
                   ))}

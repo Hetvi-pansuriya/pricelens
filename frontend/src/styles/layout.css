@@ -75,15 +75,15 @@
 
 .sidebar-nav-link:hover {
   color: var(--text-main);
-  background-color: rgba(255, 255, 255, 0.05);
+  background-color: var(--bg-inset);
 }
 
 .sidebar-nav-link.active {
   background-color: var(--bg-active-pill);
-  color: var(--text-main);
+  color: var(--primary);
   font-weight: 600;
-  border: 1px solid var(--border-subtle);
-  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.25);
+  border: 1px solid var(--primary-border);
+  box-shadow: var(--shadow-sm);
 }
 
 .nav-link-badge {
@@ -151,17 +151,17 @@
   padding: 7px 12px;
   font-size: 12.5px;
   font-weight: 500;
-  background-color: rgba(239, 68, 68, 0.12);
-  color: #FCA5A5;
-  border: 1px solid rgba(239, 68, 68, 0.28);
+  background-color: var(--danger-bg);
+  color: var(--danger-text);
+  border: 1px solid var(--danger-border);
   border-radius: var(--radius-sm);
   cursor: pointer;
   transition: all var(--transition-fast);
 }
 
 .sidebar-signout-btn:hover {
-  background-color: rgba(239, 68, 68, 0.22);
-  color: #FECACA;
+  background-color: rgba(158, 42, 43, 0.14);
+  color: #7D1F20;
 }
 
 
@@ -221,8 +221,8 @@
 
 .auth-split-right {
   flex: 1;
-  background: radial-gradient(circle at 50% 35%, rgba(63, 63, 70, 0.2) 0%, #0b0b0c 75%);
-  border-left: 1px solid var(--border-light);
+  background: radial-gradient(circle at 50% 35%, var(--primary-light) 0%, var(--bg-surface-elevated) 75%);
+  border-right: 1px solid var(--border-light);
   display: flex;
   flex-direction: column;
   justify-content: center;

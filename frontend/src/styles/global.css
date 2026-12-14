@@ -52,7 +52,7 @@ input, textarea, select {
   border-radius: var(--radius-full);
 }
 ::-webkit-scrollbar-thumb:hover {
-  background: #736B63;
+  background: var(--text-muted);
 }
 
 /* Typography styles */
