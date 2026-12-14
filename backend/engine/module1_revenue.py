@@ -122,6 +122,7 @@ def run_module1(company_data: dict) -> dict:
         }
 
     best_scenario = max(SCENARIOS, key=lambda s: aggregate_scenarios[s]["projected_mrr"])
+    best_data = aggregate_scenarios[best_scenario]
 
     currency = str(company_data.get("currency") or "USD").upper()
     curr_map = {

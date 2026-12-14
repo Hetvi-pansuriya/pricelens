@@ -171,15 +171,22 @@ async def _execute_analysis(
 
     m1_result: dict = {"error": "not run", "module": "M1"}
     m2_result: dict = {"error": "not run", "module": "M2"}
-    try:
-        m1_result, m2_result = await asyncio.gather(
-            asyncio.to_thread(run_module1, company_data),
-            run_module2(company_data, groq_client),
-        )
-    except Exception as e:
-        m1_result = {"error": str(e), "module": "M1/M2"}
-        m2_result = {"error": str(e), "module": "M1/M2"}
+    m1_raw, m2_raw = await asyncio.gather(
+        asyncio.to_thread(run_module1, company_data),
+        run_module2(company_data, groq_client),
+        return_exceptions=True,
+    )
+    if isinstance(m1_raw, BaseException):
+        m1_result = {"error": str(m1_raw), "module": "M1"}
         any_module_failed = True
+    else:
+        m1_result = m1_raw
+
+    if isinstance(m2_raw, BaseException):
+        m2_result = {"error": str(m2_raw), "module": "M2"}
+        any_module_failed = True
+    else:
+        m2_result = m2_raw
 
     if isinstance(m1_result, dict) and "error" in m1_result:
         any_module_failed = True

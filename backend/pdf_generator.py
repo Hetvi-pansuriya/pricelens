@@ -31,7 +31,7 @@ _HTML_TEMPLATE = """<!DOCTYPE html>
 
 @page {
   size: A4;
-  margin: 20mm 16mm 18mm 16mm;
+  margin: 15mm 14mm 14mm 14mm;
   background-color: #F4F1E8;
   @top-left {
     content: "PriceLens · {{ company_name }}";
@@ -40,8 +40,8 @@ _HTML_TEMPLATE = """<!DOCTYPE html>
     font-weight: 600;
     color: #858C80;
     border-bottom: 1px solid #E2E2D8;
-    padding-bottom: 5px;
-    margin-bottom: 6px;
+    padding-bottom: 4px;
+    margin-bottom: 4px;
   }
   @top-right {
     content: "Pricing Sensitivity & Strategy Report";
@@ -49,8 +49,8 @@ _HTML_TEMPLATE = """<!DOCTYPE html>
     font-size: 7.5pt;
     color: #858C80;
     border-bottom: 1px solid #E2E2D8;
-    padding-bottom: 5px;
-    margin-bottom: 6px;
+    padding-bottom: 4px;
+    margin-bottom: 4px;
   }
   @bottom-left {
     content: "Confidential · {{ generated_date_short }}";
@@ -58,7 +58,7 @@ _HTML_TEMPLATE = """<!DOCTYPE html>
     font-size: 7.5pt;
     color: #858C80;
     border-top: 1px solid #E2E2D8;
-    padding-top: 5px;
+    padding-top: 4px;
   }
   @bottom-right {
     content: "Page " counter(page) " of " counter(pages);
@@ -67,27 +67,27 @@ _HTML_TEMPLATE = """<!DOCTYPE html>
     font-weight: 600;
     color: #858C80;
     border-top: 1px solid #E2E2D8;
-    padding-top: 5px;
+    padding-top: 4px;
   }
 }
 
 @page :first {
-  margin-top: 16mm;
+  margin-top: 13mm;
   @top-left { content: none; border: none; }
   @top-right { content: none; border: none; }
 }
 
 body {
   font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Roboto, Arial, sans-serif;
-  font-size: 9pt;
-  line-height: 1.45;
+  font-size: 8.75pt;
+  line-height: 1.4;
   color: #252D27;
   background-color: #F4F1E8;
 }
 
-.section-break {
-  page-break-before: always;
-  break-before: page;
+.section-flow {
+  display: block;
+  margin-top: 12px;
 }
 
 /* ── Masthead (Page 1) ── */
@@ -250,10 +250,11 @@ body {
 /* ── Section Headings ── */
 .section-header {
   border-bottom: 1.5px solid #E2E2D8;
-  padding-bottom: 4px;
-  margin-top: 12px;
-  margin-bottom: 8px;
+  padding-bottom: 3px;
+  margin-top: 10px;
+  margin-bottom: 6px;
   page-break-after: avoid;
+  break-after: avoid;
 }
 
 .section-num {
@@ -279,9 +280,11 @@ body {
 }
 
 .section-subtitle {
-  font-size: 8.5pt;
+  font-size: 8.25pt;
   color: #565F58;
-  margin-bottom: 10px;
+  margin-bottom: 7px;
+  page-break-after: avoid;
+  break-after: avoid;
 }
 
 /* ── Callouts ── */
@@ -534,22 +537,23 @@ body {
   border-bottom: none;
 }
 
-/* ── Page 3+ Strategy Cards (Block layout, zero overlap) ── */
+/* ── Page 3+ Strategy Cards (Block layout, zero overlap & compact flow) ── */
 .strategy-card {
   display: block;
   background-color: #FFFFFF;
   border: 1px solid #E2E2D8;
   border-radius: 6px;
-  margin-bottom: 14px;
-  overflow: hidden;
-  page-break-inside: avoid;
-  break-inside: avoid;
+  margin-bottom: 9px;
 }
 
 .strategy-card-header {
   background-color: #FFFEFA;
   border-bottom: 1px solid #E2E2D8;
-  padding: 9px 14px;
+  padding: 7px 12px;
+  page-break-after: avoid;
+  break-after: avoid;
+  page-break-inside: avoid;
+  break-inside: avoid;
 }
 
 .strategy-header-table {
@@ -596,22 +600,26 @@ body {
 }
 
 .strategy-body {
-  padding: 10px 14px 12px 14px;
+  padding: 8px 12px 9px 12px;
 }
 
 .strategy-summary {
-  font-size: 8.75pt;
+  font-size: 8.5pt;
   color: #565F58;
-  line-height: 1.45;
-  margin-bottom: 9px;
+  line-height: 1.4;
+  margin-bottom: 7px;
+  page-break-after: avoid;
+  break-after: avoid;
 }
 
 .strategy-table {
   width: 100%;
   border-collapse: collapse;
-  font-size: 8.5pt;
-  margin-bottom: 9px;
+  font-size: 8.25pt;
+  margin-bottom: 7px;
   border: 1px solid #E2E2D8;
+  page-break-inside: avoid;
+  break-inside: avoid;
 }
 
 .strategy-table th {
@@ -637,19 +645,24 @@ body {
   border-bottom: none;
 }
 
+.steps-block {
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+
 .steps-heading {
-  font-size: 7pt;
+  font-size: 6.75pt;
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.06em;
   color: #858C80;
-  margin-bottom: 4px;
+  margin-bottom: 3px;
 }
 
 .steps-table {
   width: 100%;
   border-collapse: collapse;
-  font-size: 8.5pt;
+  font-size: 8.25pt;
   color: #252D27;
 }
 
@@ -806,8 +819,8 @@ body {
 </div>
 
 <!-- ════════════════════ SECTION 2: FEATURE AUDIT & BENCHMARK ════════════════════ -->
-<div class="section-break">
-  <div class="section-header" style="margin-top: 0;">
+<div class="section-flow">
+  <div class="section-header">
     <span class="section-num">04</span>
     <span class="section-title">Feature Placement Audit</span>
   </div>
@@ -917,8 +930,8 @@ body {
 </div>
 
 <!-- ════════════════════ SECTION 3: RECOMMENDED STRATEGIES ════════════════════ -->
-<div class="section-break">
-  <div class="section-header" style="margin-top: 0;">
+<div class="section-flow">
+  <div class="section-header">
     <span class="section-num">06</span>
     <span class="section-title">Recommended Pricing Strategies</span>
   </div>
@@ -981,15 +994,17 @@ body {
       {% endif %}
 
       {% if strat.steps %}
-      <div class="steps-heading">Implementation Roadmap</div>
-      <table class="steps-table">
-        {% for step in strat.steps %}
-        <tr>
-          <td class="step-num-cell">{{ loop.index }}.</td>
-          <td>{{ step }}</td>
-        </tr>
-        {% endfor %}
-      </table>
+      <div class="steps-block">
+        <div class="steps-heading">Implementation Roadmap</div>
+        <table class="steps-table">
+          {% for step in strat.steps %}
+          <tr>
+            <td class="step-num-cell">{{ loop.index }}.</td>
+            <td>{{ step }}</td>
+          </tr>
+          {% endfor %}
+        </table>
+      </div>
       {% endif %}
     </div>
   </div>
